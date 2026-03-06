@@ -2,6 +2,7 @@
 
 A production-minded experiment intelligence system that transforms raw Kaggle experiment logs into structured insights, strategy-aware rankings, and agent-assisted decision making.
 
+Goal: Load an experiments CSV , summarize past runs , and (later) use agents to suggest next experiments for Kaggle competitions.
 This is not just experiment tracking.  
 It is an **intelligent orchestration layer** designed to simulate how high-performing Kaggle practitioners reason about trade-offs between performance, stability, and iteration speed.
 
