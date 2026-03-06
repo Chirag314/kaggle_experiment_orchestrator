@@ -55,7 +55,6 @@ Below is the logical architecture of the Orchestrator Agent layer.
 ✔ Rule-based CLI assistant  
 ✔ Gemini-powered tool-calling agent  
 ✔ Kaggle notebook auto-generation  
-✔ Goal-aware model-family selection  
 
 ---
 
